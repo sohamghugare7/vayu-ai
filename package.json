@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Free, open-source voice and text desktop agent for Windows, macOS and Linux",
-  "author": "Soham Ghugare and Vayu AI contributors",
+  "author": "Soham Ghugare",
   "main": "app/main.js",
   "scripts": {
     "start": "node scripts/start.js",
@@ -181,7 +181,7 @@
     "type": "git",
     "url": "git+https://github.com/sohamghugare7/vayu-ai.git"
   },
-  "homepage": "https://vayu-ai.vercel.app",
+  "homepage": "https://vayu-ai-peach.vercel.app",
   "bugs": {
     "url": "https://github.com/sohamghugare7/vayu-ai/issues"
   },
