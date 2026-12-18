@@ -26,6 +26,8 @@ module.exports = async ({
       ? ["assets/icon.png", "packaging/omarchy/vayu.lua"]
       : [],
   );
+  const sourceMap = entries.find((s) => s.endsWith(".map"));
+  if (sourceMap) throw Error("Source map in release package: " + sourceMap);
   const extra = entries.find(
     (s) => !/^\/(app|assets|node_modules|package\.json)(\/|$)/.test(s),
   );

@@ -32,12 +32,13 @@
     "files": [
       "app/**",
       "assets/**",
-      "!node_modules/@tesseract.js-data/eng/4.0.0/**"
+      "!node_modules/@tesseract.js-data/eng/4.0.0/**",
+      "!**/*.map"
     ],
     "npmRebuild": false,
     "publish": {
       "provider": "github",
-      "owner": "auralexstudioai",
+      "owner": "sohamghugare7",
       "repo": "vayu-ai"
     },
     "mac": {
@@ -78,7 +79,8 @@
         "assets/**",
         "!node_modules/@tesseract.js-data/eng/4.0.0/**",
         "!node_modules/@koromix/koffi-win32-*/**",
-        "!node_modules/@koromix/koffi-linux-*/**"
+        "!node_modules/@koromix/koffi-linux-*/**",
+        "!**/*.map"
       ]
     },
     "win": {
@@ -118,7 +120,8 @@
         "assets/**",
         "!node_modules/@tesseract.js-data/eng/4.0.0/**",
         "!node_modules/@koromix/koffi-darwin-*/**",
-        "!node_modules/@koromix/koffi-linux-*/**"
+        "!node_modules/@koromix/koffi-linux-*/**",
+        "!**/*.map"
       ]
     },
     "icon": "assets/icon.png",
@@ -138,7 +141,8 @@
         "assets/**",
         "!node_modules/@tesseract.js-data/eng/4.0.0/**",
         "!node_modules/koffi/**",
-        "!node_modules/@koromix/**"
+        "!node_modules/@koromix/**",
+        "!**/*.map"
       ],
       "extraResources": [
         "packaging/omarchy/vayu.lua",
@@ -158,6 +162,14 @@
       "perMachine": false,
       "packElevateHelper": false,
       "artifactName": "VayuAI-${version}-win-${arch}-Setup.exe"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
     }
   },
   "devDependencies": {
