@@ -94,7 +94,7 @@ function fixture(answers, overrides = {}) {
     request: async (url) => {
       assert.match(
         url,
-        /^https:\/\/api.github.com\/repos\/auralexstudioai\/vayu-ai\/releases\?/,
+        /^https:\/\/api.github.com\/repos\/sohamghugare7\/vayu-ai\/releases\?/,
       );
       return Response.json([mac]);
     },
