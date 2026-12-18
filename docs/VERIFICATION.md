@@ -16,6 +16,7 @@ Updated 18 December 2026.
 - The Windows CI job compiled the app and produced a ZIP. Two NSIS installer attempts stopped on the same parser error, so this release ships the working Windows ZIP instead. NSIS is not claimed as supported for v0.1.0. Confirm the ZIP asset is visible in the release before calling it published.
 - A local Windows package attempt initially stopped because CMake was unavailable. CMake was installed through winget. A working Visual C++ toolchain is also required for the bundled Whisper and llama.cpp servers. Source mode does not package those services.
 - The Windows ZIP is not code-signed and the macOS app is not notarized. No such claim is made.
+- REA's first shipped-package audit found unlocked Electron fuses and dependency source maps. The release was moved to draft. Packaging now disables RunAsNode, Node CLI inspection and NODE_OPTIONS, enables embedded ASAR integrity validation and OnlyLoadAppFromAsar, and excludes `*.map`. The hardened release must pass the same audit before publication.
 
 ## Not yet established here
 
