@@ -1,0 +1,12 @@
+Vayu AI
+Copyright 2026 Soham Ghugare and Vayu AI contributors
+
+This product includes modified source code from OpenSky 0.9.1.
+Upstream: https://github.com/saadkamal/opensky
+Upstream commit: e94a0f1e2f2aa6c7d9f093c74700654db13e12df
+Copyright 2026 Saad Kamal and Opensky contributors
+Licensed under the MIT License. See LICENSE.
+
+The Vayu AI name and supplied V-shaped brand asset identify this derivative project. The upstream OpenSky mark is not used.
+
+Manrope and IBM Plex Mono are distributed under the SIL Open Font License. Their license files are included beside the bundled font files in assets/fonts.

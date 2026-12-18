@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3762 1254" width="3762" height="1254" role="img" aria-label="Vayu AI Logo Master Sheet (Transparent, Dark, and Light Modes)">
+  <title>Vayu AI Logo - All Modes (Transparent, Dark, Light)</title>
+  <defs>
+    <g id="vayu-ai-mark" fill="#32BEFA">
+      <path id="left-blade" d="M233.18 330H459.71L737.27 808.07L626.56 994.97Z"/>
+      <path id="right-wing" d="M793.59 330H1021.41L763.86 762.54L654.10 574.90Z"/>
+    </g>
+  </defs>
+
+  <g id="mode-transparent" transform="translate(0, 0)">
+    <use href="#vayu-ai-mark"/>
+  </g>
+
+  <g id="mode-dark" transform="translate(1254, 0)">
+    <rect width="1254" height="1254" fill="#060D21"/>
+    <use href="#vayu-ai-mark"/>
+  </g>
+
+  <g id="mode-light" transform="translate(2508, 0)">
+    <rect width="1254" height="1254" fill="#FFFFFF"/>
+    <use href="#vayu-ai-mark"/>
+  </g>
+</svg>
