@@ -1,45 +1,28 @@
-name: 💡 New feature or improvement
-description: Tell us what you’d like Vayu AI to do and why it’s hard today.
-title: "[FEATURE] "
+name: Feature proposal
+description: Describe a focused improvement and the desktop problem it solves.
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for the idea! Until 31 December 2026 we’re focusing on fixing bugs, and I’ll build new features myself so that everything fits together. [Here’s why](https://github.com/sohamghugare7/vayu-ai/blob/main/ANNOUNCEMENT.md).
-        Check the [roadmap](https://github.com/sohamghugare7/vayu-ai/blob/main/ROADMAP.md) and existing issues first.
-        Use invented examples. [Report vulnerabilities privately](https://github.com/sohamghugare7/vayu-ai/security/advisories/new).
+        Read `docs/VERIFICATION.md` and search existing issues first. Do not include private screenshots, credentials or unverified benchmark claims.
   - type: textarea
     id: problem
     attributes:
-      label: What task is hard today?
-      description: Give one example, the desktop you use and what you would like Vayu AI to do.
-    validations:
-      required: true
-  - type: dropdown
-    id: priority
-    attributes:
-      label: "Priority: how important is this to you?"
-      description: Your own view, from 10 to 100. There’s no wrong answer. It helps me decide what to look at first.
-      options:
-        - 100 · I can’t use Vayu AI without it
-        - 90 · I’d use Vayu AI every day if it had this
-        - 80 · It would save me a lot of time
-        - 70 · I’d use it most days
-        - 60 · I’d use it every week
-        - 50 · It would be useful now and then
-        - 40 · It would make things a little nicer
-        - 30 · A small improvement
-        - 20 · Nice to have
-        - 10 · Just an idea
+      label: Problem
+      description: What are you trying to do, on which operating system, and what stops you today?
     validations:
       required: true
   - type: textarea
-    id: scope
+    id: proposal
     attributes:
-      label: What is the smallest improvement we could test?
-      description: Mention any new permissions or data sharing, and how the user could stop or undo it.
-  - type: input
-    id: help
+      label: Proposed change
+      description: Describe the smallest useful change and how it could be tested with synthetic data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
     attributes:
-      label: Would you like to help test it?
-      description: Optional. Tell me which desktop you could try it on.
+      label: Safety review
+      options:
+        - label: This proposal preserves human approval, Stop, credential isolation and target checks.
+          required: true
