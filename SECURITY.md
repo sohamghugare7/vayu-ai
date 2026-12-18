@@ -27,4 +27,6 @@ Review dependency and workflow changes, including install hooks. Run `node scrip
 
 Pin GitHub Actions to full commit SHAs. Do not run untrusted pull-request code with signing or publishing secrets. Release binaries are unsigned unless a release explicitly states otherwise. macOS notarization and Windows Authenticode signing are not currently claimed.
 
+Packages disable RunAsNode, Node CLI inspection and NODE_OPTIONS, enforce embedded ASAR integrity, and load application code only from `app.asar`. Dependency source maps are excluded. REA verified those settings in the Windows release; this does not prove the application is secure.
+
 See `docs/VERIFICATION.md` for tested behaviour and unresolved platform coverage.
