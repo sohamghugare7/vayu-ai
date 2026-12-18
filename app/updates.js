@@ -45,7 +45,7 @@ function findUpdate(releases, current, platform, arch) {
     );
     const target = {
       darwin: ["mac-" + arch + ".zip", "latest-mac.yml"],
-      win32: ["win-" + arch + "-Setup.exe", "latest.yml"],
+      win32: ["win-" + arch + ".zip", "latest.yml"],
       linux: [
         "linux-" + arch + ".AppImage",
         arch === "x64" ? "latest-linux.yml" : "latest-linux-" + arch + ".yml",

@@ -117,7 +117,7 @@ function App() {
         <section className="platform-section" id="platforms" aria-labelledby="platform-title">
           <div className="section-intro" data-reveal><p className="kicker">Windows first. Not Windows only.</p><h2 id="platform-title">One agent, three desktops.</h2></div>
           <div className="platform-grid">
-            <article data-reveal><span className="platform-code">WIN</span><h3>Windows</h3><p>Voice and local transcription, UI Automation targets, a custom pointer, and an x64 installer.</p><a href={DOWNLOAD}>Windows downloads →</a></article>
+            <article data-reveal><span className="platform-code">WIN</span><h3>Windows</h3><p>Voice and local transcription, UI Automation targets, a custom pointer, and an x64 ZIP download.</p><a href={DOWNLOAD}>Windows downloads →</a></article>
             <article data-reveal><span className="platform-code">MAC</span><h3>macOS</h3><p>Voice and local transcription, Accessibility controls, screen capture, and Apple Silicon builds.</p><a href={DOWNLOAD}>macOS downloads →</a></article>
             <article data-reveal><span className="platform-code">LNX</span><h3>Linux</h3><p>X11 and supported Wayland desktops. Voice needs your Whisper setup or a compatible live model.</p><a href={DOWNLOAD}>Linux downloads →</a></article>
           </div>

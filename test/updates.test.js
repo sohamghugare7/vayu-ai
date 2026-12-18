@@ -33,7 +33,7 @@ test("updates select the newest stable platform and architecture, even for split
     mac,
     release(
       "0.9.1",
-      "win-x64-Setup.exe",
+      "win-x64.zip",
       "latest.yml",
       "linux-x64.AppImage",
       "latest-linux.yml",

@@ -111,8 +111,7 @@
         "vulkan-1.dll"
       ],
       "target": [
-        "zip",
-        "nsis"
+        "zip"
       ],
       "files": [
         "app/**",

@@ -28,7 +28,7 @@ Built-in commands run locally. They do not need a model call, screenshot upload,
 
 | Platform | Current support |
 | --- | --- |
-| Windows x64 | Primary development target. UI Automation, custom pointer, voice, local model, NSIS and ZIP packaging. |
+| Windows x64 | Primary development target. UI Automation, custom pointer, voice, local model and ZIP packaging. |
 | macOS | Screen capture, Accessibility controls, voice, local model, DMG and ZIP packaging. Screen Recording, Accessibility and Microphone permissions are required for those features. |
 | Linux x64 | X11 and supported Wayland desktops. Some features vary by compositor. Voice needs your Whisper setup or a compatible live model. AppImage and tar.gz packaging. |
 
