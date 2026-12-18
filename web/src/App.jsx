@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import React, { useEffect, useState } from 'react'
 
 const REPO = 'https://github.com/sohamghugare7/vayu-ai'
 const DOWNLOAD = `${REPO}/releases/latest`
