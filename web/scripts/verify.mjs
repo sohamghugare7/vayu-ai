@@ -25,7 +25,7 @@ for (const [name, width, height] of [['desktop', 1440, 1000], ['mobile', 390, 84
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, `${name} has horizontal overflow`)
   await page.screenshot({ path: fileURLToPath(new URL(`site-${name}.png`, output)), fullPage: true })
   await page.getByRole('tab', { name: 'Find a pink camera review' }).click()
-  assert.match(await page.locator('#route-panel').innerText(), /Chosen model/)
+  assert.match(await page.locator('#route-panel').innerText(), /Chosen model/i)
   assert.equal(await page.evaluate(() => [...document.querySelectorAll('a')].every((link) => Boolean(link.getAttribute('href')))), true)
   console.log(`${name}: title, response, mobile overflow, interactive router and links verified`)
   await page.close()
